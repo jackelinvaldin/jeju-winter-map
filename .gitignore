@@ -1,0 +1,9 @@
+node_modules/
+out.js
+font.css
+font.tag
+cmaps.json
+_t*.woff2
+__pycache__/
+tests/out/*
+!tests/out/.gitkeep
